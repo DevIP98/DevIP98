@@ -1,4 +1,4 @@
-# IA Pineda
+# IA PINEDA
 
 **Ingeniero de Sistemas en formación · Desarrollador Full Stack**
 
